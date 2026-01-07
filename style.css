@@ -1,0 +1,24 @@
+:root{--bg1:#071425;--bg2:#163653;--panel:rgba(8,22,40,.85);--line:#325e87;--text:#e2f2ff;--muted:#98b8d6;--accent:#69d6ff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:18px;color:var(--text);font-family:"Manrope","Avenir Next",sans-serif;background:radial-gradient(circle at 15% 8%,#245b8f 0,transparent 35%),radial-gradient(circle at 88% 92%,#2a4460 0,transparent 30%),linear-gradient(155deg,var(--bg1),var(--bg2))}
+.app{width:min(920px,96vw);border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:16px;box-shadow:0 22px 50px rgba(0,0,0,.35)}
+h1{margin:0 0 6px;font-size:clamp(1.3rem,2.4vw,2rem)}
+p{margin:0 0 12px;color:var(--muted)}
+.ui{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+input,textarea,button,select{border:1px solid #3b709f;background:#0d1e36;color:var(--text);border-radius:9px;padding:8px}
+textarea{width:100%;min-height:120px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+button{cursor:pointer;background:linear-gradient(180deg,#1f4f7d,#153a5f);font-weight:700}
+canvas{display:none;width:100%;height:320px;border:1px solid var(--line);border-radius:10px;background:#0a1a30;margin-bottom:10px}
+.out-wrap{border:1px solid var(--line);border-radius:10px;background:#0a1930;padding:8px}
+.out{margin:0;min-height:85px;white-space:pre-wrap;word-break:break-word;color:#cfe8ff}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;width:100%}
+.cell{aspect-ratio:1;border-radius:6px;border:1px solid #315c84;background:#10253f;cursor:pointer}
+.cell.on{background:#6bff9e}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.bar{height:12px;border-radius:999px;background:#1d3857;overflow:hidden;width:250px}
+.fill{height:100%;width:0;background:#ffcc66;transition:width .1s}
+.board{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;max-width:360px}
+.tile{aspect-ratio:1;border:1px solid #355f86;border-radius:4px;background:#0f2743}
+.tile.wall{background:#182436}
+.tile.player{background:#6cd7ff}
+.tile.goal{background:#6bff9e}
